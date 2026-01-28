@@ -1,0 +1,22 @@
+// Common locations for dropdown
+export const LOCATIONS = [
+  'Downtown District',
+  'Main Street',
+  'Oak Avenue',
+  'Elm Street',
+  'Central Park',
+  'City Hall',
+  'Library Square',
+  'Market Street',
+  'Riverside Drive',
+  'Highway 101',
+  'School District',
+  'Hospital Area',
+  'Shopping Mall',
+  'Residential Area',
+  'Industrial Zone',
+  'Waterfront',
+  'Sports Complex',
+  'Community Center',
+  'Other (Specify)',
+];
